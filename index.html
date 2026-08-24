@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Projeto pessoal dedicado às filósofas negras e às suas contribuições para o pensamento filosófico, social e político.">
+
+    <title>Vozes do Pensamento | Filósofas Negras</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <h1>Vozes do Pensamento</h1>
+
+        <p class="cargo">
+            Filósofas Negras que transformam o mundo
+        </p>
+
+        <!-- MENU -->
+        <nav>
+            <a href="#hero">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#filosofas">Filósofas</a>
+            <a href="#pensamentos">Pensamentos</a>
+            <a href="#leituras">Leituras</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <!-- HERO -->
+        <section id="hero">
+
+            <div class="hero-texto">
+                <h2>Filosofia também tem voz negra.</h2>
+
+                <p>
+                    Um espaço dedicado à apresentação de filósofas negras,
+                    suas histórias, pensamentos e contribuições para a Filosofia.
+                </p>
+            </div>
+
+            <div class="hero-imagem">
+
+             
+                <img
+                    src="capa.png"
+                    alt="Representação de filósofas negras"
+                    onerror="this.style.display='none'; document.getElementById('erro-imagem').style.display='block';">
+
+                <p id="erro-imagem" style="display: none;">
+                    Não foi possível carregar a imagem.
+                    Verifique se o arquivo se chama exatamente
+                    <strong>capa.png</strong> e está na mesma pasta do HTML.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SOBRE -->
+        <section id="sobre">
+
+            <h2>Sobre o projeto</h2>
+
+            <p>
+                Este projeto nasceu do desejo de conhecer, valorizar e
+                compartilhar pensamentos produzidos por mulheres negras
+                que contribuíram e continuam contribuindo para a construção
+                do conhecimento filosófico.
+            </p>
+
+            <p>
+                Aqui, Filosofia é entendida como espaço de questionamento,
+                resistência, existência e transformação.
+            </p>
+
+              <button id="botao-sobre" type="button">
+              Conheça o projeto
+              </button>
+
+           <p id="Mensagem-sobre"></p>
+
+
+        </section>
+
+
+        <!-- FILÓSOFAS -->
+        <section id="filosofas">
+
+            <h2>Filósofas em destaque</h2>
+
+            <div class="projetos-grid">
+
+                <article>
+                    <h3>Lélia Gonzalez</h3>
+
+                    <p>
+                        Intelectual, filósofa e antropóloga brasileira.
+                        Sua produção refletiu sobre racismo, sexismo,
+                        cultura e sociedade brasileira.
+                    </p>
+                </article>
+
+
+                <article>
+                    <h3>Angela Davis</h3>
+
+                    <p>
+                        Filósofa e ativista estadunidense conhecida por
+                        suas reflexões sobre racismo, gênero, classe,
+                        encarceramento e justiça social.
+                    </p>
+                </article>
+
+
+                <article>
+                    <h3>Sueli Carneiro</h3>
+
+                    <p>
+                        Filósofa e intelectual brasileira que desenvolve
+                        importantes reflexões sobre racismo, feminismo
+                        negro e relações de poder.
+                    </p>
+                </article>
+
+
+                <article>
+                    <h3>Beatriz Nascimento</h3>
+
+                    <p>
+                        Historiadora, pesquisadora e pensadora brasileira
+                        que produziu importantes reflexões sobre identidade,
+                        território, quilombos e população negra.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PENSAMENTOS -->
+        <section id="pensamentos">
+
+            <h2>Pensamentos que atravessam</h2>
+
+            <div class="projetos-grid">
+
+                <article>
+                    <h3>Identidade</h3>
+
+                    <p>
+                        Pensar quem somos também significa compreender
+                        as histórias, culturas e relações sociais que
+                        atravessam nossas existências.
+                    </p>
+                </article>
+
+
+                <article>
+                    <h3>Racismo</h3>
+
+                    <p>
+                        A Filosofia pode ajudar a questionar estruturas
+                        sociais que produzem desigualdade e exclusão.
+                    </p>
+                </article>
+
+
+                <article>
+                    <h3>Liberdade</h3>
+
+                    <p>
+                        A liberdade pode ser pensada não apenas como
+                        escolha individual, mas também como luta coletiva.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- LEITURAS -->
+        <section id="leituras">
+
+            <h2>Para conhecer mais</h2>
+
+            <ul>
+                <li>
+                    Mulheres, raça e classe - Angela Davis
+                </li>
+
+                <li>
+                    Lugar de Negro - Lélia Gonzalez e Carlos Hasenbalg
+                </li>
+
+                <li>
+                    Racismo, Sexismo e Desigualdade no Brasil - Lélia Gonzalez
+                </li>
+
+                <li>
+                    Escritos de uma vida - Sueli Carneiro
+                </li>
+            </ul>
+
+            <button id="botao-habilidades" type="button">
+                Explorar leituras
+            </button>
+              <p id="Mensagem-sobre"></p>
+
+        </section>
+
+
+        <!-- CONTATO -->
+        <section id="contato">
+
+            <h2>Compartilhe uma indicação</h2>
+
+            <p>
+                Conhece uma filósofa negra ou uma obra que deveria estar aqui?
+                Envie sua indicação.
+            </p>
+
+            <form id="formulario">
+
+                <p>
+                    <label for="nome">Nome</label>
+                    <br>
+
+                    <input
+                        type="text"
+                        id="nome"
+                        name="nome"
+                        required>
+                </p>
+
+
+                <p>
+                    <label for="email">E-mail</label>
+                    <br>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        required>
+                </p>
+
+
+                <p>
+                    <label for="mensagem">Sua indicação</label>
+                    <br>
+
+                    <textarea
+                        id="mensagem"
+                        name="mensagem"
+                        rows="5"
+                        required></textarea>
+                </p>
+
+
+                <p>
+                    <input
+                        type="submit"
+                        value="Enviar indicação">
+                </p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <p>
+            &copy; 2026 Vozes do Pensamento
+        </p>
+
+        <p>
+            Projeto pessoal sobre Filosofia e Pensamento Negro
+        </p>
+
+        <p>
+
+            <a class="link-social" href="#">
+                Instagram
+            </a>
+
+            |
+
+            <a class="link-social" href="#">
+                GitHub
+            </a>
+
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
+
